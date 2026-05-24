@@ -1,0 +1,8 @@
+{
+  "name": "GramVikas - Digital Village Platform",
+  "description": "A comprehensive platform for rural development management connecting BDOs, Panchayat Secretaries, and Villagers for transparent project tracking and issue reporting.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
